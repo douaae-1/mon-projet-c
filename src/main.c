@@ -7,6 +7,14 @@ int soustraction(int a, int b) { return a - b; }
 int multiplication(int a, int b) { return a * b; }
 float division(int a, int b) { return (b != 0) ? (float)a / b : 0; }
 
+int puissance(int base, int exposant) {
+    int resultat = 1;
+    for (int i = 0; i < exposant; i++) {
+        resultat *= base;
+    }
+    return resultat;
+}
+
 int main() {
     int x = 10, y = 5;
     printf("=== Calculatrice basique ===\n\n");
@@ -27,6 +35,7 @@ int main() {
     y = 3;
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
+    printf("Puissance : %d ^ %d = %d\n", x, y, puissance(x, y));
 
     return 0;
 }
