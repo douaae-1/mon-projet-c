@@ -1,2 +1,2 @@
 # Mon Projet C
-Projet d'exemple en C pour apprendre Git et GitHub.
+Version modifiee dans la branche main.
