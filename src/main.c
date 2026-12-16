@@ -36,6 +36,7 @@ int main() {
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
     printf("Puissance : %d ^ %d = %d\n", x, y, puissance(x, y));
+    printf("\nFin du programme.\n");
 
     return 0;
 }
